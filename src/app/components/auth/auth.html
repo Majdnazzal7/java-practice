@@ -1,0 +1,11 @@
+<form class="auth-form" (ngSubmit)="submit()">
+  <a class="back-link" routerLink="/">← Home</a>
+  <h1>{{ isRegister ? 'Create account' : 'Sign in' }}</h1>
+  @if (isRegister) { <label>Name<input name="name" [(ngModel)]="name" required></label> }
+  <label>Email<input type="email" name="email" [(ngModel)]="email" required></label>
+  <label>Password<input type="password" name="password" [(ngModel)]="password" minlength="6" required></label>
+  @if (error()) { <p class="form-error">{{ error() }}</p> }
+  <button class="button primary">{{ isRegister ? 'Create account' : 'Sign in' }}</button>
+  <p><a [routerLink]="isRegister ? '/login' : '/register'">{{ isRegister ? 'Sign in instead' : 'Create an account' }}</a></p>
+  <small>Demo only. Data is saved in this browser.</small>
+</form>

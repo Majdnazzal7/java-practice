@@ -1,0 +1,13 @@
+<section class="page-intro">
+  <p class="eyebrow">THE BOOKSHELF</p>
+  <h1>Our books</h1>
+  <p>Choose a story to explore.</p>
+</section>
+<section class="book-grid">
+  @for (book of books; track book.id) {
+    <a class="book-card" [routerLink]="['/books', book.id]">
+      <div class="cover"><strong>{{ book.title }}</strong></div>
+      <div class="card-meta"><b>{{ book.title }}</b><small>{{ book.author }}</small></div>
+    </a>
+  }
+</section>

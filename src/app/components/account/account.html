@@ -1,0 +1,6 @@
+<section class="account-card">
+  <h1>My account</h1>
+  <p>Hello, {{ auth.currentUser()?.name }}!</p>
+  <p>{{ auth.currentUser()?.email }}</p>
+  <button class="button outline" (click)="logout()">Log out</button>
+</section>

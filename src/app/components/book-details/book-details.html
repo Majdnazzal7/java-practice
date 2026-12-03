@@ -1,0 +1,9 @@
+<a class="back-link" routerLink="/books">← All books</a>
+@if (book) {
+  <section class="details">
+    <div class="cover"><strong>{{ book.title }}</strong></div>
+    <div><p class="eyebrow">BOOK DETAILS</p><h1>{{ book.title }}</h1><p>By {{ book.author }}</p><p>{{ book.description }}</p></div>
+  </section>
+} @else {
+  <h1>Book not found</h1>
+}

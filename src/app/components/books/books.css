@@ -1,0 +1,13 @@
+.page-intro { padding: 45px 0 25px; }
+.eyebrow { color: #ce7353; font-size: 12px; }
+h1 { color: #293a30; }
+.book-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; padding-bottom: 60px; }
+.book-card { color: inherit; text-decoration: none; }
+.cover { height: 230px; display: grid; place-items: center; padding: 24px; text-align: center; background: #ead0ba; color: #694c38; border-radius: 5px; }
+.book-card:nth-child(2) .cover { background: #cbd9dc; color: #3d5661; }
+.book-card:nth-child(3) .cover { background: #d0d9c9; color: #3d5945; }
+.cover strong { font-size: 23px; }
+.card-meta { padding: 12px 2px; }
+.card-meta b, .card-meta small { display: block; }
+.card-meta small { margin-top: 4px; color: #888; }
+@media (max-width: 600px) { .book-grid { grid-template-columns: 1fr 1fr; gap: 12px; } .cover { height: 175px; } }

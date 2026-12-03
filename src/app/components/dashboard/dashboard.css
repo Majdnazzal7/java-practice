@@ -1,0 +1,5 @@
+.intro { padding: 80px 0 55px; }
+.eyebrow { color: #ce7353; font-size: 12px; }
+h1 { max-width: 600px; font-size: 48px; color: #293a30; }
+.message { padding: 25px 0 60px; color: #77786f; }
+@media (max-width: 600px) { .intro { padding-top: 45px; } h1 { font-size: 36px; } }
